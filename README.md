@@ -2,6 +2,16 @@
 
 Python 애플리케이션, 게임 개발, 데이터 분석과 딥러닝 실습을 소스와 설명으로 연결한 포트폴리오입니다. 각 폴더에서 구현 목적, 실행 방법, 확인된 결과와 남은 범위를 읽을 수 있습니다.
 
+## 최근 작업
+
+### [CampusCommons](https://github.com/ghwls9896/CampusCommons) · Unity 6 팀 프로젝트
+
+전체 공간과 탈출룸을 담당했습니다. [추격·포획 #27](https://github.com/ghwls9896/CampusCommons/pull/27), [배전함 #37](https://github.com/ghwls9896/CampusCommons/pull/37), [학교 씬 #39](https://github.com/ghwls9896/CampusCommons/pull/39), [아바타 상태 연동 #107](https://github.com/ghwls9896/CampusCommons/pull/107), [공간·이름표 #114](https://github.com/ghwls9896/CampusCommons/pull/114), [카메라 입력 #117](https://github.com/ghwls9896/CampusCommons/pull/117) 등 팀 검토 후 병합된 변경을 확인할 수 있습니다. 실제 카메라·다인 접속 등 모든 실기기 검증이 끝났다는 뜻은 아닙니다.
+
+### 냉장메이트 · 웹앱 MVP
+
+냉장고 사진에서 재료를 등록하고 레시피를 추천하는 수업 팀 프로젝트입니다. 앱과 MVP 개발을 맡았습니다. 소스 공개 저장소는 아직 없습니다.
+
 ## 프로젝트
 | 프로젝트 | 핵심 경험 | 상태 |
 |---|---|---|
